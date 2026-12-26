@@ -1,0 +1,20 @@
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+credentials*
+*secret*
+
+# Private prospect data — never commit real outreach records
+*tracker*.xlsx
+*tracker*.csv
+!examples/tracker-template.csv
+leads/
+prospects/
+owner-emails*
+
+# Local tooling
+node_modules/
+.DS_Store
+__pycache__/
